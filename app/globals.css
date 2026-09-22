@@ -3,6 +3,7 @@
 :root {
   --background: #0a0a0a;
   --foreground: #ffffff;
+  --header-height: 72px;
 }
 
 /* Design tokens from Figma: Personal Website → 🎨 Design System */
@@ -128,3 +129,15 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
 }
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* metal-fx hardcodes a #272727 fill on its root wrapper (no prop exposes it) — override it. */
+.metal-fx-root[data-variant="circle"] {
+  background: transparent;
+}
+
