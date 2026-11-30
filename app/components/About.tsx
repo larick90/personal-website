@@ -1,3 +1,5 @@
+import SkillList from "./SkillList";
+
 const skills = [
   "Design Strategy",
   "Stakeholder Management",
@@ -34,13 +36,13 @@ const skills = [
 
 export default function About() {
   return (
-    <section id="about" className="flex min-h-[calc(100vh-var(--header-height))] w-full flex-col justify-center bg-light">
-      <div className="mx-auto flex w-full max-w-360 flex-col items-start gap-16 px-20 py-30">
-        <h2 className="bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h2 text-transparent">
+    <section id="about" className="flex min-h-[calc(100svh-var(--header-height))] w-full flex-col justify-center bg-light">
+      <div className="mx-auto flex w-full max-w-360 flex-col items-start gap-10 px-5 py-16 md:gap-16 md:px-10 xl:px-20 xl:py-30">
+        <h2 className="bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h3 text-transparent md:text-h2">
           ABOUT
         </h2>
-        <div className="flex w-full items-start gap-20">
-          <div className="flex w-155 flex-col items-start gap-10">
+        <div className="flex w-full flex-col items-start gap-12 xl:flex-row xl:gap-20">
+          <div className="flex w-full flex-col items-start gap-10 xl:w-155 xl:shrink-0">
             <div className="flex flex-col items-start gap-4">
               <p className="text-label text-muted">SENIOR PRODUCT DESIGNER</p>
               <p className="text-display-lg text-dark">11+</p>
@@ -58,18 +60,9 @@ export default function About() {
               contributing to team hiring.
             </p>
           </div>
-          <div className="flex min-w-0 flex-1 flex-col items-start gap-4">
+          <div className="flex w-full min-w-0 flex-1 flex-col items-start gap-4">
             <p className="text-label text-muted">EXPERT CAPABILITIES</p>
-            <div className="flex flex-wrap items-start gap-2">
-              {skills.map((skill) => (
-                <span
-                  key={skill}
-                  className="rounded-full border border-black/5 bg-[#e8eaf0] px-4 py-2 text-caption text-dark"
-                >
-                  {skill}
-                </span>
-              ))}
-            </div>
+            <SkillList skills={skills} />
           </div>
         </div>
       </div>

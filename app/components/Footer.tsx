@@ -8,8 +8,8 @@ const socialLinks = [
 
 export default function Footer() {
   return (
-    <footer className="flex w-full items-center justify-between border-t border-subtle bg-dark px-20 py-10">
-      <div className="flex items-center gap-8">
+    <footer className="flex w-full flex-col items-center justify-between gap-6 border-t border-subtle bg-dark px-5 py-8 md:px-10 lg:flex-row lg:px-20 lg:py-10">
+      <div className="flex flex-col items-center gap-4 text-center lg:flex-row lg:gap-8 lg:text-left">
         <p className="text-caption text-secondary">© 2026 Ilarion Kovalskyi. All rights reserved.</p>
         <p className="text-caption text-secondary">Senior Product Designer</p>
         <div className="flex items-center gap-6">

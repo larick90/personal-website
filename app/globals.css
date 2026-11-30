@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Short phone screens (e.g. iPhone SE) — tighter hero so the logo ticker stays on the first screen */
+@custom-variant short (@media (max-width: 767px) and (max-height: 740px));
+
 :root {
   --background: #0a0a0a;
   --foreground: #ffffff;
@@ -51,6 +54,15 @@
   --text-display-hero--letter-spacing: -2px;
   --text-display-hero--font-weight: 900;
 
+  /* Mobile display sizes */
+  --text-display-hero-mobile: 2.75rem;
+  --text-display-hero-mobile--line-height: 3.125rem;
+  --text-display-hero-mobile--letter-spacing: -1px;
+  --text-display-hero-mobile--font-weight: 900;
+  --text-display-lg-mobile: 2.25rem;
+  --text-display-lg-mobile--line-height: 2.75rem;
+  --text-display-lg-mobile--letter-spacing: -1px;
+  --text-display-lg-mobile--font-weight: 700;
   --text-display-lg: 3.5rem;
   --text-display-lg--line-height: 4rem;
   --text-display-lg--letter-spacing: -1.5px;

@@ -33,8 +33,8 @@ function Logo({ logo }: { logo: (typeof logos)[number] }) {
 
 export default function Ticker() {
   return (
-    <section className="w-full overflow-hidden border-y border-subtle bg-dark py-8">
-      <div className="flex w-max animate-[marquee_60s_linear_infinite] items-center gap-20 motion-reduce:animate-none">
+    <section className="w-full overflow-hidden border-y border-subtle bg-dark py-5 md:py-8">
+      <div className="flex w-max animate-[marquee_60s_linear_infinite] items-center gap-12 motion-reduce:animate-none md:gap-20">
         {[...logos, ...logos].map((logo, i) => (
           <Logo key={`${logo.name}-${i}`} logo={logo} />
         ))}

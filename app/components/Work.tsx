@@ -70,10 +70,10 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
           <Image src={project.glow} alt="" fill className="max-w-none" />
         </div>
       </div>
-      <div className="flex flex-1 flex-col items-start gap-4 p-8">
-        <div className="flex w-full items-center justify-between">
+      <div className="flex flex-1 flex-col items-start gap-4 p-6 lg:p-8">
+        <div className="flex w-full items-center justify-between gap-4">
           <p className="text-h5 text-primary">{project.name}</p>
-          <p className="text-label text-muted">{project.years}</p>
+          <p className="shrink-0 text-label text-muted">{project.years}</p>
         </div>
         <p className="flex-1 text-[15px] leading-[1.5] text-muted">{project.description}</p>
         <div className="flex flex-wrap items-start gap-2">
@@ -93,11 +93,11 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
 
 export default function Work() {
   return (
-    <section id="work" className="flex w-full flex-col items-start gap-14 bg-dark px-20 py-30">
-      <h2 className="self-center bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h2 text-transparent">
+    <section id="work" className="flex w-full flex-col items-start gap-10 bg-dark px-5 py-16 md:gap-14 md:px-10 lg:px-20 lg:py-30">
+      <h2 className="self-center bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h3 text-transparent md:text-h2">
         FEATURED PROJECTS
       </h2>
-      <div className="grid w-full grid-cols-2 gap-8">
+      <div className="grid w-full grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
         {projects.map((project) => (
           <ProjectCard key={project.name} project={project} />
         ))}

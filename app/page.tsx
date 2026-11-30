@@ -14,7 +14,7 @@ export default function Home() {
       className="flex min-h-screen flex-col items-center bg-zinc-50 font-sans dark:bg-black"
     >
       <Header />
-      <div className="flex min-h-[calc(100vh-var(--header-height))] w-full flex-col">
+      <div className="flex min-h-[calc(100svh-var(--header-height))] w-full flex-col">
         <Hero />
         <Ticker />
       </div>

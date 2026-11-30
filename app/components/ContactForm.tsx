@@ -5,7 +5,7 @@ import { sendContact } from "../actions/contact";
 import { INQUIRY_TYPES, type ContactState } from "../actions/contact-shared";
 
 const field =
-  "w-full rounded-xl border border-subtle bg-glass px-4 py-3 text-body-sm text-primary placeholder:text-muted outline-none transition-colors focus:border-brand-primary";
+  "w-full rounded-xl border border-subtle bg-glass px-4 py-3 text-body text-primary md:text-body-sm placeholder:text-muted outline-none transition-colors focus:border-brand-primary";
 const label = "flex flex-col gap-2 text-label text-secondary";
 
 export default function ContactForm() {
@@ -14,7 +14,7 @@ export default function ContactForm() {
 
   if (state.status === "success") {
     return (
-      <div className="flex w-full flex-col items-start gap-3 rounded-[28px] border border-[#1f1f23] bg-card-dark p-10">
+      <div className="flex w-full flex-col items-start gap-3 rounded-[28px] border border-[#1f1f23] bg-card-dark p-6 md:p-10">
         <p className="text-h4 text-primary">Thanks — message sent!</p>
         <p className="text-body text-muted">I&rsquo;ll get back to you within a couple of days.</p>
       </div>
@@ -24,9 +24,9 @@ export default function ContactForm() {
   return (
     <form
       action={action}
-      className="flex w-full flex-col gap-5 rounded-[28px] border border-[#1f1f23] bg-card-dark p-10 shadow-[0px_4px_12px_0px_rgba(0,0,0,0.15)]"
+      className="flex w-full flex-col gap-5 rounded-[28px] border border-[#1f1f23] bg-card-dark p-6 shadow-[0px_4px_12px_0px_rgba(0,0,0,0.15)] md:p-10"
     >
-      <div className="grid grid-cols-2 gap-5">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <label className={label}>
           Full name*
           <input name="name" required autoComplete="name" placeholder="Full name" defaultValue={v.name} className={field} />
@@ -45,7 +45,7 @@ export default function ContactForm() {
         </label>
       </div>
 
-      <div className="grid grid-cols-2 gap-5">
+      <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <label className={label}>
           Company
           <input name="company" autoComplete="organization" placeholder="Company name" defaultValue={v.company} className={field} />

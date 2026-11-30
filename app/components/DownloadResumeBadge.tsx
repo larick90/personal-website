@@ -13,13 +13,13 @@ export default function DownloadResumeBadge({ ref }: { ref?: Ref<HTMLDivElement>
         href="https://drive.google.com/file/d/1p6JLu9q3PkKn1jH2f6La5HapPW8qqD4_/view?usp=sharing"
         target="_blank"
         rel="noopener noreferrer"
-        className="flex size-60 flex-col items-center justify-center gap-2 rounded-full bg-black"
+        className="flex size-36 flex-col short:size-24 items-center justify-center gap-1 rounded-full bg-black md:size-60 md:gap-2"
       >
         <span className="text-center text-label text-primary">
           <span className="block">Download</span>
           <span className="block">Resume</span>
         </span>
-        <Image src="/resume-badge-arrow.svg" alt="" width={32} height={32} className="size-8" />
+        <Image src="/resume-badge-arrow.svg" alt="" width={32} height={32} className="size-6 md:size-8" />
       </a>
     </MetalFx>
   );

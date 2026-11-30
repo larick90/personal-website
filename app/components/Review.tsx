@@ -56,8 +56,8 @@ const testimonials: Testimonial[] = [
 
 function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
   return (
-    <div className="flex h-90 w-140 shrink-0 flex-col items-start gap-7 rounded-2xl border border-light bg-light p-9">
-      <div className="line-clamp-[9] flex-1 text-body text-dark">
+    <div className="flex w-[calc(100vw-56px)] max-w-140 shrink-0 snap-start flex-col items-start gap-7 rounded-2xl border border-light bg-light p-6 md:h-90 md:w-140 md:p-9">
+      <div className="line-clamp-[9] text-body text-dark md:flex-1">
         <p>{testimonial.quote}</p>
         {testimonial.bullets && (
           <ul className="list-disc">
@@ -69,7 +69,7 @@ function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
           </ul>
         )}
       </div>
-      <div className="flex w-full items-center gap-3">
+      <div className="mt-auto flex w-full items-center gap-3">
         <Image
           src={testimonial.avatar}
           alt=""
@@ -108,7 +108,7 @@ export default function Review() {
 
   const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
     const el = scrollerRef.current;
-    if (!el) return;
+    if (!el || e.pointerType !== "mouse") return;
     dragState.current = { dragging: true, startX: e.clientX, startScrollLeft: el.scrollLeft };
     el.setPointerCapture(e.pointerId);
   };
@@ -120,6 +120,7 @@ export default function Review() {
   };
 
   const endDrag = (e: React.PointerEvent<HTMLDivElement>) => {
+    if (!dragState.current.dragging) return;
     dragState.current.dragging = false;
     scrollerRef.current?.releasePointerCapture(e.pointerId);
   };
@@ -146,8 +147,8 @@ export default function Review() {
   };
 
   return (
-    <section id="reviews" className="flex min-h-[calc(100vh-var(--header-height))] w-full flex-col items-start justify-center gap-14 bg-light px-20 py-30">
-      <h2 className="self-center bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h2 text-transparent">
+    <section id="reviews" className="flex min-h-[calc(100svh-var(--header-height))] w-full flex-col items-start justify-center gap-10 bg-light px-5 py-16 md:gap-14 md:px-10 lg:px-20 lg:py-30">
+      <h2 className="self-center bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h3 text-transparent md:text-h2">
         WHAT PEOPLE SAY
       </h2>
       <div
@@ -157,7 +158,7 @@ export default function Review() {
         onPointerUp={endDrag}
         onPointerLeave={endDrag}
         onScroll={updateThumb}
-        className="flex w-full cursor-grab select-none items-start gap-6 overflow-x-auto active:cursor-grabbing [&::-webkit-scrollbar]:hidden [scrollbar-width:none]"
+        className="flex w-full cursor-grab select-none items-stretch gap-4 overflow-x-auto max-md:snap-x max-md:snap-mandatory md:gap-6 active:cursor-grabbing [&::-webkit-scrollbar]:hidden [scrollbar-width:none]"
       >
         {testimonials.map((testimonial) => (
           <TestimonialCard key={testimonial.name} testimonial={testimonial} />
