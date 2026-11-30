@@ -10,7 +10,7 @@ export default function DownloadResumeBadge({ ref }: { ref?: Ref<HTMLDivElement>
   return (
     <MetalFx ref={ref} variant="circle" preset="chromatic" disableGlow>
       <a
-        href="https://docs.google.com/document/d/1TX_h0PYLWNQZutFeQA4dsTBnSpZpkp1-/edit?usp=sharing&ouid=108194861694208335230&rtpof=true&sd=true"
+        href="https://drive.google.com/file/d/1p6JLu9q3PkKn1jH2f6La5HapPW8qqD4_/view?usp=sharing"
         target="_blank"
         rel="noopener noreferrer"
         className="flex size-60 flex-col items-center justify-center gap-2 rounded-full bg-black"
