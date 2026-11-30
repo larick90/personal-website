@@ -13,7 +13,7 @@ export default function DownloadResumeBadge({ ref }: { ref?: Ref<HTMLDivElement>
         href="https://drive.google.com/file/d/1p6JLu9q3PkKn1jH2f6La5HapPW8qqD4_/view?usp=sharing"
         target="_blank"
         rel="noopener noreferrer"
-        className="flex size-36 flex-col short:size-24 items-center justify-center gap-1 rounded-full bg-black md:size-60 md:gap-2"
+        className="flex size-36 flex-col items-center justify-center gap-1 rounded-full bg-black md:size-60 md:gap-2"
       >
         <span className="text-center text-label text-primary">
           <span className="block">Download</span>

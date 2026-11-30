@@ -1,9 +1,9 @@
 import Image from "next/image";
 
 const navLinks = [
-  { label: "Work", href: "#work" },
-  { label: "About", href: "#about" },
-  { label: "Contact", href: "#contact" },
+  { label: "Work", href: "#work", mobile: false },
+  { label: "About", href: "#about", mobile: false },
+  { label: "Contact", href: "#contact", mobile: true },
 ];
 
 export default function Header() {
@@ -14,8 +14,12 @@ export default function Header() {
         <p className="text-label-lg text-primary">Ilarion Kovalskyi</p>
       </div>
       <nav className="flex items-center gap-5 text-label text-secondary md:gap-8">
-        {navLinks.map(({ label, href }) => (
-          <a key={label} href={href} className="hover:text-primary transition-colors">
+        {navLinks.map(({ label, href, mobile }) => (
+          <a
+            key={label}
+            href={href}
+            className={`transition-colors hover:text-primary ${mobile ? "" : "max-md:hidden"}`}
+          >
             {label}
           </a>
         ))}
