@@ -94,6 +94,9 @@ export default async function Image() {
               backgroundImage: `linear-gradient(90deg, ${BLUE}, ${PURPLE})`,
               backgroundClip: "text",
               color: "transparent",
+              // background-clip:text only paints inside the box — pad it so descenders (g) aren't cut
+              padding: "0 12px 20px 0",
+              margin: "0 -12px -20px 0",
             }}
           >
             Product Designer
