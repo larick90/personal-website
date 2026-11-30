@@ -87,26 +87,36 @@ export default async function Image() {
         </div>
 
         {/* Headline */}
-        <div style={{ display: "flex", flexDirection: "column", fontSize: 92, fontWeight: 900, lineHeight: 1.05, letterSpacing: -3 }}>
-          <div>Crafting digital products</div>
-          <div style={{ display: "flex" }}>
-            <span style={{ marginRight: 24 }}>with</span>
-            <span
-              style={{
-                backgroundImage: `linear-gradient(90deg, ${BLUE}, ${PURPLE})`,
-                backgroundClip: "text",
-                color: "transparent",
-              }}
-            >
-              cinematic scale
-            </span>
+        <div style={{ display: "flex", flexDirection: "column", fontSize: 112, fontWeight: 900, lineHeight: 1.02, letterSpacing: -3.5 }}>
+          <div>Senior</div>
+          <div
+            style={{
+              backgroundImage: `linear-gradient(90deg, ${BLUE}, ${PURPLE})`,
+              backgroundClip: "text",
+              color: "transparent",
+            }}
+          >
+            Product Designer
           </div>
         </div>
 
         {/* Footer */}
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontSize: 28, color: "#a0a0a0" }}>
-          <div>Senior Product Designer · 11+ years</div>
-          <div style={{ color: "#ffffff", fontWeight: 500 }}>ilarion-kovalskyi.vercel.app</div>
+          <div>11+ years · SaaS, B2B & AI products</div>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              padding: "18px 34px",
+              borderRadius: 9999,
+              backgroundImage: `linear-gradient(90deg, ${BLUE}, ${PURPLE})`,
+              color: "#ffffff",
+              fontWeight: 500,
+              fontSize: 28,
+            }}
+          >
+            View portfolio →
+          </div>
         </div>
       </div>
     ),

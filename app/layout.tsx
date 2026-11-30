@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 const title = "Ilarion Kovalskyi — Senior Product Designer";
 const description =
-  "Senior Product Designer with 11+ years crafting high-fidelity user experiences and scalable design systems for SaaS, B2B and AI-powered products.";
+  "Senior Product Designer with 11+ years crafting user experiences and design systems for SaaS, B2B and AI products.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ilarion-kovalskyi.vercel.app"),
