@@ -151,10 +151,21 @@
   &:hover {
     border-color: color-mix(in srgb, --theme(--text-color-primary) 30%, transparent);
   }
+  &:focus-visible {
+    outline: 2px solid --theme(--color-brand-primary);
+    outline-offset: 4px;
+  }
   &:disabled {
     opacity: 0.6;
     cursor: default;
   }
+}
+
+/* metal-fx resets `outline: 0 !important` on its children, which hides the keyboard focus ring
+   on "Explore Projects" and the resume badge — restore it with a more specific selector. */
+.metal-fx-root[data-normalize="true"] .metal-fx-content > :focus-visible {
+  outline: 2px solid var(--color-brand-primary) !important;
+  outline-offset: 4px;
 }
 
 html {
