@@ -37,13 +37,13 @@ export default function Hero() {
   return (
     <section className="relative flex w-full flex-1 items-center overflow-hidden bg-dark">
       <HeroDots />
-      <div className="relative mx-auto flex h-full w-full max-w-360 flex-col items-start justify-between gap-8 px-5 py-8 short:gap-5 short:py-4 md:gap-12 md:px-10 md:py-12 xl:flex-row xl:items-center xl:gap-0 xl:px-20 xl:py-16">
+      <div className="relative mx-auto flex h-full w-full max-w-360 flex-col items-start justify-between gap-12 px-5 py-16 md:px-10 xl:flex-row xl:items-center xl:gap-0 xl:px-20 xl:py-16">
         <div className="absolute -left-25 top-25 size-100">
           <Image src="/hero-glow.svg" alt="" fill className="max-w-none" />
         </div>
 
-        <div className="relative flex w-full flex-col items-start gap-6 md:gap-8 xl:w-190">
-          <div className="flex flex-col items-start gap-3 md:gap-4">
+        <div className="relative flex w-full flex-col items-start gap-8 xl:w-190">
+          <div className="flex flex-col items-start gap-4">
             <div className="flex items-center gap-2 rounded-full bg-brand-accent/12 py-1.5 pl-3 pr-4">
               <Image src="/hero-badge-dot.svg" alt="" width={8} height={8} className="size-2" />
               <p className="text-label-sm text-brand-accent">Available for new projects</p>
