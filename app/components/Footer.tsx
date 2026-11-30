@@ -20,9 +20,9 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label={label}
-              className="size-4"
+              className="group size-4"
             >
-              <Image src={icon} alt="" width={16} height={16} className="size-4" />
+              <Image src={icon} alt="" width={16} height={16} className="size-4 opacity-50 transition-opacity group-hover:opacity-100" />
             </a>
           ))}
         </div>

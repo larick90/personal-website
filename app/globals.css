@@ -124,6 +124,41 @@
   --font-mono: var(--font-geist-mono);
 }
 
+/* Default button style (e.g. "People Say About Me", "Send message") */
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: calc(infinity * 1px);
+  border: 1px solid --theme(--border-color-subtle);
+  background-color: --theme(--background-color-dark);
+  padding: calc(--theme(--spacing) * 3.5) calc(--theme(--spacing) * 7);
+  font-size: 15px;
+  font-weight: 500;
+  color: --theme(--text-color-primary);
+  cursor: pointer;
+  transition: border-color 150ms, opacity 150ms;
+
+  &:hover {
+    border-color: color-mix(in srgb, --theme(--text-color-primary) 30%, transparent);
+  }
+  &:disabled {
+    opacity: 0.6;
+    cursor: default;
+  }
+}
+
+html {
+  /* Anchor links land below the sticky header */
+  scroll-padding-top: var(--header-height);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 body {
   background: var(--background);
   color: var(--foreground);

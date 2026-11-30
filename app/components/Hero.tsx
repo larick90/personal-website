@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { setBendConfig, useMetalBend } from "metal-fx";
 import DownloadResumeBadge from "./DownloadResumeBadge";
+import HeroDots from "./HeroDots";
 
 const MetalFx = dynamic(() => import("metal-fx").then((mod) => mod.MetalFx), { ssr: false });
 
@@ -35,6 +36,7 @@ export default function Hero() {
 
   return (
     <section className="relative flex w-full flex-1 items-center overflow-hidden bg-dark">
+      <HeroDots />
       <div className="relative mx-auto flex h-full w-full max-w-360 items-center justify-between px-20 py-16">
         <div className="absolute -left-25 top-25 size-100">
           <Image src="/hero-glow.svg" alt="" fill className="max-w-none" />
@@ -69,8 +71,8 @@ export default function Hero() {
               </a>
             </MetalFx>
             <a
-              href="#philosophy"
-              className="rounded-full border border-subtle bg-dark px-7 py-3.5 text-[15px] font-medium text-primary"
+              href="#reviews"
+              className="btn"
             >
               People Say About Me
             </a>
@@ -90,9 +92,9 @@ export default function Hero() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={label}
-            className="flex size-9 items-center justify-center rounded-full bg-glass"
+            className="group flex size-9 items-center justify-center rounded-full bg-glass"
           >
-            <Image src={icon} alt="" width={16} height={16} className="size-4" />
+            <Image src={icon} alt="" width={16} height={16} className="size-4 opacity-50 transition-opacity group-hover:opacity-100" />
           </a>
         ))}
       </div>

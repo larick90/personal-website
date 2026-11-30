@@ -34,7 +34,7 @@ const skills = [
 
 export default function About() {
   return (
-    <section className="w-full bg-light">
+    <section id="about" className="flex min-h-[calc(100vh-var(--header-height))] w-full flex-col justify-center bg-light">
       <div className="mx-auto flex w-full max-w-360 flex-col items-start gap-16 px-20 py-30">
         <h2 className="bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h2 text-transparent">
           ABOUT

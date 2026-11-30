@@ -7,6 +7,7 @@ const projects = [
     description: "An AI ecosystem for public-tender intelligence",
     tags: ["Product Design", "UX/UI", "Web", "SaaS"],
     image: "/project-tenderai.png",
+    href: "https://www.behance.net/gallery/255366407/AI-Ecosystem-for-Public-Tender-Intelligence",
     glow: "/project-glow-blue.svg",
     crop: { width: "192.09%", height: "214.05%", left: "-92.06%", top: "-35.24%" },
   },
@@ -17,6 +18,7 @@ const projects = [
       "Accumulate Wallet lets people secure, manage, and transact with ACME — the native token of a blockchain organized around identity rather than raw addresses.",
     tags: ["Product Design", "UX/UI"],
     image: "/project-accumulate.png",
+    href: "https://www.behance.net/gallery/255093201/Accumulate-Crypto-Wallet-Staking-Identity-Platform",
     glow: "/project-glow-purple.svg",
   },
   {
@@ -26,6 +28,7 @@ const projects = [
       "A specialized workspace for defining and preparing web projects, then connecting them to development workflows.",
     tags: ["UX/UI", "Web"],
     image: "/project-webscoper.png",
+    href: "https://webscoper-design-system.vercel.app/?path=/docs/introduction--docs",
     glow: "/project-glow-blue.svg",
   },
   {
@@ -35,14 +38,21 @@ const projects = [
       "A nutrition tracking app for people following a keto diet — calorie and macro tracking, personalized meal plans, a recipe library, activity tracking, community.",
     tags: ["Mobile", "UX/UI", "Product Design"],
     image: "/project-ketobalance.png",
+    href: "https://www.behance.net/gallery/254277257/KetoBalance-Nutrition-Tracker-App-Redesign",
     glow: "/project-glow-green.svg",
   },
 ];
 
 function ProjectCard({ project }: { project: (typeof projects)[number] }) {
   return (
-    <div className="flex flex-col overflow-hidden rounded-[28px] border border-[#1f1f23] bg-card-dark shadow-[0px_4px_12px_0px_rgba(0,0,0,0.15)]">
-      <div className="relative h-105 w-full overflow-hidden">
+    <a
+      href={project.href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={`${project.name} — open project`}
+      className="flex flex-col overflow-hidden rounded-[28px] border border-[#1f1f23] bg-card-dark shadow-[0px_4px_12px_0px_rgba(0,0,0,0.15)] outline-none transition-colors hover:border-subtle focus-visible:ring-2 focus-visible:ring-brand-primary"
+    >
+      <div className="relative aspect-[1248/840] w-full overflow-hidden">
         {project.crop ? (
           <Image
             src={project.image}
@@ -77,14 +87,14 @@ function ProjectCard({ project }: { project: (typeof projects)[number] }) {
           ))}
         </div>
       </div>
-    </div>
+    </a>
   );
 }
 
 export default function Work() {
   return (
-    <section className="flex w-full flex-col items-start gap-14 bg-dark px-20 py-30">
-      <h2 className="bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h2 text-transparent">
+    <section id="work" className="flex w-full flex-col items-start gap-14 bg-dark px-20 py-30">
+      <h2 className="self-center bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h2 text-transparent">
         FEATURED PROJECTS
       </h2>
       <div className="grid w-full grid-cols-2 gap-8">

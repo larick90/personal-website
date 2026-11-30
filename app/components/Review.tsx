@@ -146,8 +146,8 @@ export default function Review() {
   };
 
   return (
-    <section className="flex w-full flex-col items-start gap-14 bg-light px-20 py-30">
-      <h2 className="bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h2 text-transparent">
+    <section id="reviews" className="flex min-h-[calc(100vh-var(--header-height))] w-full flex-col items-start justify-center gap-14 bg-light px-20 py-30">
+      <h2 className="self-center bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h2 text-transparent">
         WHAT PEOPLE SAY
       </h2>
       <div
