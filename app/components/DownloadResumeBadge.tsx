@@ -8,7 +8,7 @@ const MetalFx = dynamic(() => import("metal-fx").then((mod) => mod.MetalFx), { s
 
 export default function DownloadResumeBadge({ ref }: { ref?: Ref<HTMLDivElement> }) {
   return (
-    <MetalFx ref={ref} variant="circle" preset="chromatic" disableGlow>
+    <MetalFx ref={ref} variant="circle" preset="chromatic" theme="dark" disableGlow>
       <a
         href="https://drive.google.com/file/d/1p6JLu9q3PkKn1jH2f6La5HapPW8qqD4_/view?usp=sharing"
         target="_blank"

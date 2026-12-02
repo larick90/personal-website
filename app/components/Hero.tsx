@@ -65,7 +65,7 @@ export default function Hero() {
           </p>
 
           <div className="flex items-center gap-3 md:gap-4">
-            <MetalFx variant="button" preset="chromatic" strength={0.6}>
+            <MetalFx variant="button" preset="chromatic" theme="dark" strength={0.6}>
               <a href="#work" className="block whitespace-nowrap rounded-full bg-transparent px-5 py-3 text-[14px] font-semibold text-primary md:px-7 md:py-3.5 md:text-[15px]">
                 Explore Projects
               </a>
