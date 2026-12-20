@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Showreel from "./Showreel";
 
 const projects = [
   {
@@ -97,6 +98,7 @@ export default function Work() {
       <h2 className="self-center bg-gradient-to-r from-brand-primary to-brand-secondary bg-clip-text text-h3 text-transparent md:text-h2">
         FEATURED PROJECTS
       </h2>
+      <Showreel />
       <div className="grid w-full grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
         {projects.map((project) => (
           <ProjectCard key={project.name} project={project} />
